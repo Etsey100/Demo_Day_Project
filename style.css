@@ -1,0 +1,116 @@
+/* Basic page setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f3e9;
+  color: #333;
+}
+
+/* Navigation bar */
+header nav {
+  background-color: white;
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+nav img {
+  height: 80px;
+  width: 80px;
+  float: left;
+  position: relative;
+  top: -30px;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+nav a.active {
+  font-weight: bold;
+  border-bottom: 2px solid black;
+}
+
+h1,h2 {
+  text-align: center;
+}
+
+/* Big welcome section */
+.hero {
+
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  color: black;
+  padding: 40px 10px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+/* Search box area */
+.search-box {
+  background-color: white;
+  padding: 15px;
+  margin: 20px auto 0;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.search-input {
+  display: flex;
+}
+
+.search-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+}
+
+.search-input button {
+  background-color: #1e73be;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+/* Stats text */
+.stats {
+  text-align: center;
+  font-size: 16px;
+  padding: 15px;
+}
+
+/* Location list */
+.locations {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  padding: 15px;
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

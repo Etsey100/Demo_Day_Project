@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Rescue Finder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="universal.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <img src="logo.png">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="locations.html">Locations</a>
+      <a href="resources.html">Resources</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Food Rescue Finder</h1>
+    <p>Connecting people to free food and reducing waste</p>
+    
+    <div class="search-box">
+      <label for="zip">Enter your ZIP code</label>
+      <div class="search-input">
+        <input type="text" id="zip" placeholder="Enter your ZIP code" />
+        <button id="findFood">Find Food Near Me</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <p><strong>1 in 8</strong> families in our community face food insecurity</p>
+  </section>
+
+  <section class="locations">
+    <h2>Location(s)</h2>
+    <div class="cards" id="results">
+      <!-- Cards will be loaded here from JS when the user puts in thier zipcode-->
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

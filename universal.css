@@ -1,0 +1,55 @@
+/* Basic page setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f3e9;
+  color: #333;
+}
+
+/* Navigation bar */
+header nav {
+  background-color: white;
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+nav img {
+  height: 78px;
+  width: 78px;
+  float: left;
+  position: relative;
+  top: -30px;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+nav a.active {
+  font-weight: bold;
+  border-bottom: 2px solid black;
+}
+
+.locations {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  padding: 15px;
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
