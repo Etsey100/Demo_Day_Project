@@ -1,347 +1,1099 @@
 [
   {
-    "name": "Food Bank For New York City",
-    "address": "39 Broadway, New York, NY 10006",
-    "zip": "10006",
-    "hours": "Mon-Fri, call for hours",
-    "type": "Food bank central office",
-    "link": "https://www.foodbanknyc.org/"
+    "name": "Metropolitan New York Coordinating Council on Jewish Poverty, Inc.",
+    "address": "77 Water Street, Manhattan, NY 10005",
+    "zip": "10005",
+    "hours": "Monday-Friday: 8 AM–5 PM (as listed by findhelp.org)",
+    "type": "Non-profit social services with largest kosher food pantry and soup kitchens",
+    "link": "http://www.metcouncil.org"
   },
   {
-    "name": "New York Common Pantry",
-    "address": "8 East 109th Street, New York, NY 10029",
-    "zip": "10029",
-    "hours": "Mon-Sat: 8am-4pm",
-    "type": "Food pantry",
-    "link": "https://nycommonpantry.org/"
-  },
-  {
-    "name": "Holy Apostles Soup Kitchen",
-    "address": "296 9th Ave, New York, NY 10001",
-    "zip": "10001",
-    "hours": "Mon-Fri: 10:30am-12:30pm",
-    "type": "Soup kitchen",
-    "link": "https://holyapostlesnyc.org/soup-kitchen-and-pantry/"
-  },
-  {
-    "name": "St. John's Bread & Life",
-    "address": "795 Lexington Ave, Brooklyn, NY 11221",
-    "zip": "11221",
-    "hours": "Mon-Fri: 8am-12pm",
-    "type": "Soup kitchen & pantry",
-    "link": "https://www.breadandlife.org/"
-  },
-  {
-    "name": "Campaign Against Hunger",
-    "address": "2010 Fulton St, Brooklyn, NY 11233",
-    "zip": "11233",
-    "hours": "Call for schedule",
-    "type": "Food pantry"
-  },
-  {
-    "name": "Astoria Food Pantry",
-    "address": "25-82 Steinway St, Queens, NY 11103",
-    "zip": "11103",
-    "hours": "Call for schedule",
-    "type": "Food pantry",
-    "link": "https://www.tcahnyc.org/"
-  },
-  {
-    "name": "Part of the Solution (POTS)",
-    "address": "2759 Webster Ave, Bronx, NY 10458",
-    "zip": "10458",
-    "hours": "Mon-Sat: 8am-4pm",
-    "type": "Pantry & meals",
-    "link": "https://potsbronx.org/english/"
-  },
-  {
-    "name": "City Meals on Wheels",
-    "address": "355 Lexington Avenue, New York, NY 10017",
-    "zip": "10017",
-    "hours": "Homebound senior delivery",
-    "type": "Meal delivery",
-    "link": "https://www.citymeals.org/"
-  },
-  {
-    "name": "The Bowery Mission",
-    "address": "227 Bowery, New York, NY 10002",
-    "zip": "10002",
-    "hours": "Meals served daily",
-    "type": "Soup kitchen & shelter",
-    "link": "https://www.bowery.org/"
-  },
-   {
     "name": "ACTS Community Development Corporation",
-    "address": "2114 Mermaid Avenue, Brooklyn NY",
+    "address": "2114 Mermaid Avenue, Brooklyn, NY 11224",
     "zip": "11224",
-    "hours": "Mon-Fri 9am-5pm",
-    "type": "Food Pantry",
-    "link": "https://www.foodhelpline.org/resources/acts-community-development-corporation"
+    "hours": "Not provided",
+    "type": "Non-profit food pantry / soup kitchen via Lighthouse Mission",
+    "link": "https://www.actsnyc.com/"
   },
   {
     "name": "American Council of Minority Women, Inc.",
-    "address": "1090 Coney Island Avenue, Brooklyn NY",
+    "address": "1090 Coney Island Avenue, Brooklyn, NY 11230",
     "zip": "11230",
-    "hours": "Mon-Fri 10am-4pm",
-    "type": "Food Pantry",
-    "link": "https://opengovny.com/corporation/3851137"
+    "hours": "Not provided",
+    "type": "Community service organization (food services unclear)",
+    "link": "http://acmwny.com/"
   },
   {
     "name": "Arab American Association of New York, Inc.",
-    "address": "6803 5th Avenue, Brooklyn NY",
+    "address": "6803 5th Avenue, Brooklyn, NY 11220",
     "zip": "11220",
-    "hours": "Tue-Sat 9am-5pm",
-    "type": "Food Pantry",
-    "link": "https://www.arabamericanny.org/"
+    "hours": "Monday-Friday: 9 AM–5 PM (general office hours)",
+    "type": "Community and immigrant support organization",
+    "link": "http://www.arabamericanny.org"
   },
   {
     "name": "Apna Brooklyn Community Center, Inc.",
-    "address": "1236 Neptune Avenue, 2nd Floor, Brooklyn NY",
+    "address": "1236 Neptune Avenue, 2nd Floor, Brooklyn, NY 11235",
     "zip": "11235",
-    "hours": "Mon-Fri 9am-5pm",
-    "type": "Food Pantry",
-    "link": "https://www.apnabrooklyn.com/"
+    "hours": "Monday-Friday: 9 AM–5 PM; Saturday & Sunday: Closed",
+    "type": "Community center (programs include food distributions)",
+    "link": "http://www.apnabrooklyn.com/"
   },
   {
-    "name": "Arab-American Family Support Center, Inc.",
-    "address": "150 Court Street, 3rd Floor, Brooklyn NY",
+    "name": "Arab-American Family Support Center, Inc., The",
+    "address": "150 Court Street, 3rd Floor, Brooklyn, NY 11201",
     "zip": "11201",
-    "hours": "Mon-Fri 9am-6pm",
+    "hours": "Monday-Friday: 9 AM–6 PM",
+    "type": "Family support center (social and legal services)",
+    "link": "https://www.aafscny.org/"
+  },
+  {
+    "name": "Bay Ridge Community Development Center Inc.",
+    "address": "6806 5th Avenue, Brooklyn, NY 11220",
+    "zip": "11220",
+    "hours": "Monday-Friday: 10 AM–5 PM; Saturday: food distribution starts ~11 AM",
+    "type": "Community development and hot meals distribution on Saturdays",
+    "link": "https://brcdc.org/"
+  },
+  {
+    "name": "Bensonhurst Council of Jewish Organizations",
+    "address": "8635 21st Avenue, Brooklyn, NY 11214",
+    "zip": "11214",
+    "hours": "Tuesday: 10 AM–4 PM; as per WhyHunger directory",
+    "type": "Food pantry",
+    "link": "http://www.bencojo.org/"
+  },
+  {
+    "name": "Bergen Basin Community Development Corporation d/b/a Millennium Development",
+    "address": "2331 Bergen Avenue, Brooklyn, NY 11234",
+    "zip": "11234",
+    "hours": "Not provided",
+    "type": "Community development organization (youth, families, seniors)",
+    "link": "https://www.milldev.org/"
+  },
+  {
+    "name": "BHRAGS Home Care Corp.",
+    "address": "2005 Nostrand Ave, Brooklyn, NY 11210",
+    "zip": "11210",
+    "hours": "Not provided",
+    "type": "Home care and nutrition support services (meal preparation, nutrition planning)",
+    "link": "https://bhrags.org/"
+  },
+  {
+    "name": "Black Veterans for Social Justice, Inc.",
+    "address": "665 Willoughby Avenue, Brooklyn, NY 11206",
+    "zip": "11206",
+    "hours": "Monday–Friday: 8 AM–6 PM; Saturday & Sunday: Closed",
+    "type": "Veterans’ support & advocacy organization (includes case management and social services)",
+    "link": "https://bvsj.org/"
+  },
+  {
+    "name": "Bnai Raphael Chesed Organization, Inc.",
+    "address": "3846 Flatlands Ave. Flr 1, Brooklyn, NY 11234",
+    "zip": "11234",
+    "hours": "Not provided",
+    "type": "Food pantry (kosher) plus clothing, furniture, and household support",
+    "link": "https://bnairaphael.org/"
+  },
+  {
+    "name": "Boro Park Jewish Community Council",
+    "address": "1310 46th Street, Brooklyn, NY 11219",
+    "zip": "11219",
+    "hours": "Mon–Thurs: 9 AM–4 PM; Friday: 9 AM–12 PM; Sat–Sun: Closed",
+    "type": "Jewish community social services (SNAP assistance, legal, benefits)",
+    "link": "http://bpjcc.org/"
+  },
+  {
+    "name": "Brooklyn Emerge, Inc.",
+    "address": "1001 Newkirk Ave, Brooklyn",
+    "zip": "11230",
+    "hours": "Not provided",
+    "type": "Community Organization",
+    "link": "https://brooklynemerge.org/"
+  },
+  {
+    "name": "Camp Friendship, Inc.",
+    "address": "339 8th Street, Brooklyn",
+    "zip": "11215",
+    "hours": "Saturdays 9 AM – 12 PM (Food Pantry)",
+    "type": "Youth & Family Services",
+    "link": "https://www.campfriendshipbrooklyn.org/"
+  },
+  {
+    "name": "The Campaign Against Hunger, Inc.",
+    "address": "2010 Fulton Street, Brooklyn",
+    "zip": "11233",
+    "hours": "Mon–Fri: 9:30 AM – 5:30 PM (Pantry); Mon–Fri: 9 AM – 5 PM (Benefits Access)",
+    "type": "Food Pantry & Social Services",
+    "link": "https://www.tcahnyc.org/"
+  },
+  {
+    "name": "Center for Family Life in Sunset Park, Inc.",
+    "address": "443 39th Street, Brooklyn",
+    "zip": "11232",
+    "hours": "Mon–Fri: 9 AM – 5 PM (Main Office); Food Pantry: Mon & Fri (by appointment), Tues–Thurs (1 PM – 4 PM)",
+    "type": "Family & Social Services",
+    "link": "https://centerforfamilylife.org/"
+  },
+  {
+    "name": "Catholic Charities Neighborhood Services, Inc.",
+    "address": "191 Joralemon Street, Brooklyn",
+    "zip": "11201",
+    "hours": "Mon, Tues, Wed, Fri: 9 AM – 4 PM; Thurs: 9 AM – 12 PM (By Appointment Only)",
+    "type": "Social Services",
+    "link": "https://www.ccbq.org/contact/"
+  },
+  {
+    "name": "Chinese American Social Services Center, Inc.",
+    "address": "124 Avenue O, Brooklyn",
+    "zip": "11204",
+    "hours": "Not provided",
+    "type": "Social Services",
+    "link": "https://documentedny.com/2023/04/14/chinese-organizations-community-immigrants-in-new-york/"
+  },
+  {
+    "name": "Collective Focus Resource Hub, Inc.",
+    "address": "1046 Broadway, Brooklyn",
+    "zip": "11221",
+    "hours": "Tues–Sat: 10 AM – 5 PM",
+    "type": "Community Resource Center",
+    "link": "https://collectivefocus.site/"
+  },
+  {
+    "name": "Community Help in Park Slope, Inc. (CHiPS)",
+    "address": "200 Fourth Avenue, Brooklyn",
+    "zip": "11217",
+    "hours": "Mon–Fri: 11 AM – 1 PM",
+    "type": "Soup Kitchen & Women's Shelter",
+    "link": "https://chipsonline.org/"
+  },
+  {
+    "name": "Cong Chasdei Lev",
+    "address": "1573 39th Street, Brooklyn",
+    "zip": "11218",
+    "hours": "Not provided",
+    "type": "Religious Organization",
+    "link": "https://www.findhelp.org/provider/cong-chasdei-lev--brooklyn-ny/6536779750440960"
+  },
+  {
+    "name": "Council of Jewish Organizations of Flatbush, Inc.",
+    "address": "1523 Avenue M, 3rd Floor, Brooklyn",
+    "zip": "11230",
+    "hours": "Not provided",
+    "type": "Community Organization",
+    "link": "https://www.findhelp.org/provider/council-jewish-organizations-flatbush-inc--brooklyn-ny/6536779750440960"
+  },
+  {
+  "name": "Council of Peoples Organization, Inc.",
+    "address": "1077 Coney Island Avenue",
+    "zip": "11230",
+    "hours": "Mon-Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://copo.org"
+  },
+  {
+    "name": "Crown Heights Jewish Community Council, Inc.",
+    "address": "387 Kingston Ave",
+    "zip": "11225",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://chjcc.org"
+  },
+  {
+    "name": "Crown Heights Youth Collective, Inc.",
+    "address": "113 Rogers Avenue",
+    "zip": "11216",
+    "hours": "Mon: 11:00 AM - 6:00 PM; Wed: 11:00 AM - 6:00 PM; Fri: 11:00 AM - 6:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.chycbrooklyn.org"
+  },
+  {
+    "name": "Elite Learners, Inc.",
+    "address": "45 Belmont Ave",
+    "zip": "11212",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.elitelearners.org"
+  },
+  {
+    "name": "Expecting Relief",
+    "address": "2832 Fulton St",
+    "zip": "11207",
+    "hours": "Tue: 10:00 AM - 6:00 PM; Wed: 10:00 AM - 6:00 PM; Thu: 10:00 AM - 6:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.expectingrelief.org"
+  },
+  {
+    "name": "Family Services Network of New York, Inc.",
+    "address": "1420 Bushwick Ave",
+    "zip": "11207",
+    "hours": "Mon: 10:00 AM - 1:00 PM; Wed: 10:00 AM - 1:00 PM; Thu: 10:00 AM - 1:00 PM",
+    "type": "Nonprofit",
+    "link": "https://fsnny1.org"
+  },
+  {
+    "name": "Flatbush Community Fund, Inc.",
+    "address": "1968 Flatbush Avenue",
+    "zip": "11220",
+    "hours": "Mon: 10:00 AM - 6:00 PM; Tue: 10:00 AM - 6:00 PM; Wed: 10:00 AM - 6:00 PM; Thu: 10:00 AM - 6:00 PM; Fri: 10:00 AM - 6:00 PM",
+    "type": "Nonprofit",
+    "link": "https://fcfund.org"
+  },
+  {
+    "name": "Grandma's Love, Inc.",
+    "address": "261 68th Street, Ground Floor",
+    "zip": "11220",
+    "hours": "Mon: 10:00 AM - 5:00 PM; Tue: 10:00 AM - 5:00 PM; Wed: 10:00 AM - 5:00 PM; Thu: 10:00 AM - 5:00 PM; Fri: 10:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.grandmasloveinc.org"
+  },
+  {
+    "name": "Grant House Unity Corp.",
+    "address": "2049 Flatbush Avenue",
+    "zip": "11234",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.granthouseunity.org"
+  },
+  {
+    "name": "Health Essential Association, Inc.",
+    "address": "2101 E16th Street 2FL",
+    "zip": "11229",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.healthessentialassociation.org"
+  },
+  {
+    "name": "Hebrew Educational Society",
+    "address": "9502 Seaview Avenue",
+    "zip": "11236",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.thehes.org"
+  },
+  {
+    "name": "IGUD Harabonim of America, Inc.",
+    "address": "11 Sunrise Plaza, Suite 305",
+    "zip": "11580",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.igud.org"
+  },
+  {
+    "name": "Institute for Community Equity and Sharing, Inc.",
+    "address": "13 Greene Avenue",
+    "zip": "11238",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.onecommunitynyc.org"
+  },
+  {
+    "name": "Jewish Community Council of Canarsie, Inc.",
+    "address": "1170 Pennsylvania Avenue, Suite 1B",
+    "zip": "11239",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.jcccanarsie.org"
+  },
+  {
+    "name": "Jewish Community Council of Greater Coney Island, Inc.",
+    "address": "3001 West 37th Street",
+    "zip": "11224",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.jccgci.org"
+  },
+  {
+    "name": "Kings Bay YM-YWHA, Inc.",
+    "address": "3495 Nostrand Avenue",
+    "zip": "11229",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.kingsbayy.org"
+  },
+  {
+    "name": "Life of Hope",
+    "address": "1377 Brooklyn Ave",
+    "zip": "11203",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.lifeofhope.org"
+  },
+  {
+    "name": "Make the Road New York",
+    "address": "301 Grove St.",
+    "zip": "11237",
+    "hours": "Mon: 9:00 AM - 5:00 PM; Tue: 9:00 AM - 5:00 PM; Wed: 9:00 AM - 5:00 PM; Thu: 9:00 AM - 5:00 PM; Fri: 9:00 AM - 5:00 PM",
+    "type": "Nonprofit",
+    "link": "https://www.maketheroadny.org"
+  },
+   {
+    "name": "Out of the Walls Ministries, Inc.",
+    "address": "1010 Cleveland Street, Brooklyn, NY 11208",
+    "zip": "11208",
+    "hours": "Not specified",
+    "type": "Community Service",
+    "link": "https://www.outofthewallsnyc.com/"
+  },
+  {
+    "name": "Pakistani American Youth Organization, Inc.",
+    "address": "1045 Coney Island Avenue, Brooklyn, NY 11230",
+    "zip": "11230",
+    "hours": "Monday - Friday: 11:00 AM - 5:00 PM; Sunday: Closed",
+    "type": "Youth Services",
+    "link": "https://payousa.org/"
+  },
+  {
+    "name": "Reaching Out Community Services, Inc.",
+    "address": "7708 New Utrecht Avenue, Brooklyn, NY 11214",
+    "zip": "11214",
+    "hours": "Monday - Friday: 10:00 AM - 4:00 PM",
+    "type": "Community Service",
+    "link": "https://rcsprograms.org/"
+  },
+  {
+    "name": "People In Need, Inc.",
+    "address": "944 Newkirk Avenue, Brooklyn, NY 11230",
+    "zip": "11230",
+    "hours": "Friday: 2:30 PM - 4:30 PM; Saturday: 1:30 PM - 4:00 PM; Sunday: 1:30 PM - 4:00 PM",
+    "type": "Community Service",
+    "link": "https://www.instrumentl.com/990-report/people-in-need-inc"
+  },
+  {
+    "name": "SBH Community Service Network, Inc.",
+    "address": "425 Kings Hwy, Brooklyn, NY 11223-1629",
+    "zip": "11223",
+    "hours": "Not specified",
+    "type": "Community Service",
+    "link": "https://www.sbhonline.org/"
+  },
+  {
+    "name": "Seeds in the Middle",
+    "address": "153 Warren Street, Brooklyn, NY 11201",
+    "zip": "11201",
+    "hours": "Wednesday: 12:30 PM - 3:30 PM (Farmstand at PS-IS 178)",
+    "type": "Youth Services",
+    "link": "https://seedsinthemiddle.org/"
+  },
+  {
+    "name": "Shorefront Jewish Community Council, Inc.",
+    "address": "128 Brighton Beach Avenue, 5th Floor, Suite 505, Brooklyn, NY 11235",
+    "zip": "11235",
+    "hours": "Food Pantry distributions occur on a monthly schedule; please call 718-743-0575, ext. 0 for details.",
+    "type": "Community Service",
+    "link": "https://shorefrontjcc.org/"
+  },
+  {
+    "name": "Southside Community Mission, Inc.",
+    "address": "280 Marcy Avenue, Brooklyn, NY 11211",
+    "zip": "11211",
+    "hours": "Monday - Friday: 9:00 AM - 4:00 PM",
+    "type": "Community Service",
+    "link": "https://southsidecm.org/"
+  },
+  {
+    "name": "Southside United Housing Development Fund Corporation",
+    "address": "434 S 5th St, Brooklyn, NY 11211",
+    "zip": "11211",
+    "hours": "Not specified",
+    "type": "Housing Services",
+    "link": "https://lossures.org/"
+  },
+  {
+    "name": "Sri Durga Mandir Multicultural Community Center, Inc.",
+    "address": "18 Ashford Street, Brooklyn, NY 11207",
+    "zip": "11207",
+    "hours": "Not specified",
+    "type": "Community Service",
+    "link": "http://www.sridurgamandir.org/"
+  },
+  {
+    "name": "St. Patrick's Church",
+    "address": "9511 4th Avenue, Brooklyn, NY 11209-7414",
+    "zip": "11209",
+    "hours": "Not specified",
+    "type": "Religious / Community Service",
+    "link": "https://stpatrickbklyn.org/"
+  },
+  {
+    "name": "Trinity Human Services Corporation",
+    "address": "153 A Johnson Avenue, Brooklyn, NY 11206",
+    "zip": "11206",
+    "hours": "Not specified",
+    "type": "Community Service",
+    "link": "https://www.trinityhumanservices.org/"
+  },
+  {
+    "name": "United Jewish Organizations of Williamsburg, Inc.",
+    "address": "32 Penn Street, Brooklyn, NY 11249",
+    "zip": "11249",
+    "hours": "Not specified",
+    "type": "Community Service",
+    "link": "https://unitedjewish.org/"
+  },
+  {
+    "name": "Vinegar Hill Food Pantry",
+    "address": "228 York St., Brooklyn, NY 11201",
+    "zip": "11201",
+    "hours": "Not specified",
     "type": "Food Pantry",
-    "link": "https://aafscny.org/"
+    "link": "https://vinegarhillfoodpantry.org/"
+  },
+  {
+    "name": "Women’s Empowerment Coalition of New York City",
+    "address": "437 77th Street, Brooklyn, NY 11209",
+    "zip": "11209",
+    "hours": "Not specified",
+    "type": "Community Service / Women’s Services",
+    "link": "https://wecnyc.org/"
+  },
+  {
+    "name": "Yemeni American Merchants Association",
+    "address": "352 86th Street, #B1, Brooklyn, NY 11209",
+    "zip": "11209",
+    "hours": "Not specified",
+    "type": "Community Service / Merchants Support",
+    "link": "https://yamausa.org/"
   },
   {
     "name": "Albanian & American Open Hand Association",
-    "address": "2141 Holland Avenue, Suite ML, Bronx, NY",
+    "address": "2141 Holland Avenue, Suite ML, Bronx, NY 10462",
     "zip": "10462",
-    "hours": "Not provided",
-    "type": "Food Bank / Pantry",
-    "link": "https://www.aaopenhand.org/"
+    "hours": "Wednesday 8:00 AM - 3:00 PM; Thursday 8:00 AM - 3:00 PM",
+    "type": "Community Service",
+    "link": "mailto:aaoha.org@gmail.com"
   },
   {
     "name": "BronxWorks, Inc.",
-    "address": "60 East Tremont Avenue, Bronx, NY",
+    "address": "60 East Tremont Avenue, Bronx, NY 10453",
     "zip": "10453",
-    "hours": "Tuesday 10:00 AM - 1:00 PM, Thursday 12:00 PM - 3:00 PM",
-    "type": "Food Bank / Pantry",
+    "hours": "Monday - Thursday 9:00 AM - 7:00 PM; Friday 9:00 AM - 5:00 PM; Saturday 8:00 AM - 4:00 PM",
+    "type": "Community Service",
     "link": "https://bronxworks.org/"
   },
   {
     "name": "Christ Disciples International Ministries, Inc.",
-    "address": "399 East Mosholu Parkway North A/K/A 3031 Webster Avenue, Bronx, NY",
+    "address": "399 East Mosholu Parkway North A/K/A 3031 Webster Avenue, Bronx, NY 10467",
     "zip": "10467",
-    "hours": "Monday, Wednesday, Saturday 10:00 AM - 1:00 PM",
-    "type": "Food Bank / Pantry",
-    "link": "https://www.christdisciples.org/"
+    "hours": "Monday - Tuesday 8:00 AM - 5:00 PM; Wednesday 9:00 AM - 5:00 PM",
+    "type": "Religious / Community Service",
+    "link": "https://christdisciples.org/"
   },
   {
     "name": "Destination Tomorrow, Inc.",
-    "address": "452 East 149th Street, 3rd Floor, Bronx, NY",
+    "address": "452 East 149th Street, 3rd Floor, Bronx, NY 10455",
     "zip": "10455",
-    "hours": "Monday - Thursday 10:00 AM - 5:00 PM, Friday 10:00 AM - 3:00 PM",
-    "type": "Food Bank / Pantry",
+    "hours": "Monday - Thursday 10:00 AM - 5:00 PM; Friday 10:00 AM - 3:00 PM",
+    "type": "Community Service / LGBTQ+ Services",
     "link": "https://destinationtomorrow.org/"
   },
   {
-    "name": "Disciples of Galilee, Inc.",
-    "address": "725 Castle Hill Avenue, Bronx, NY",
+    "name": "Disciples of Galilee, Inc., The",
+    "address": "725 Castle Hill Avenue, Bronx, NY 10473",
     "zip": "10473",
-    "hours": "Wednesday 1:30 PM - 3:00 PM, Friday 1:30 PM - 3:00 PM",
-    "type": "Food Bank / Pantry",
-    "link": "https://www.nycservice.org/organization/001Qq00000MuaFTIAZ?layoutViewMode=tablet"
-  }, 
+    "hours": "Friday 1:00 PM - 2:30 PM",
+    "type": "Community Service / Food Pantry",
+    "link": "https://www.thedisciplesofgalilee.org/"
+  },
+  {
+    "name": "Gambian Youths Organization, The",
+    "address": "214 E 181st, Bronx, NY 10457",
+    "zip": "10457",
+    "hours": "1st and 3rd Sunday of each month 3:00 PM - 5:00 PM",
+    "type": "Youth Services / Food Pantry",
+    "link": "https://www.thegyo.com/"
+  },
+  {
+    "name": "Kingsbridge Heights Community Center, Inc.",
+    "address": "3101 Kingsbridge Terrace, Bronx, NY 10463",
+    "zip": "10463",
+    "hours": "Monday - Friday 8:00 AM - 8:00 PM; Tuesday and Thursday 11:00 AM - 1:30 PM (Food Pantry)",
+    "type": "Community Center / Food Pantry",
+    "link": "https://www.khcc-nyc.org/"
+  },
+  {
+    "name": "Mosholu-Montefiore Community Center, Inc.",
+    "address": "3450 Dekalb Avenue, Bronx, NY 10467",
+    "zip": "10467",
+    "hours": "Monday–Friday: 7:00 AM – 9:00 PM; Saturday: 9:00 AM – 5:00 PM; Sunday: Closed",
+    "type": "Community Center",
+    "link": "https://www.mmcc.org/"
+  },
+  {
+    "name": "Part of the Solution",
+    "address": "2759 Webster Ave, Bronx, NY 10458",
+    "zip": "10458",
+    "hours": "Monday–Saturday: 8:30 AM – 3:00 PM",
+    "type": "Food Pantry",
+    "link": "https://potsbronx.org/"
+  },
+  {
+    "name": "Union Grove Baptist Church",
+    "address": "1488 Hoe Ave., Bronx, NY 10460",
+    "zip": "10460",
+    "hours": "Sunday Worship: 10:00 AM; Tuesday–Thursday: 10:00 AM – 3:00 PM; Wednesday Noon Day Prayer: 12:00 PM; Wednesday Prayer Meeting: 7:00 PM",
+    "type": "Religious / Community Service",
+    "link": "https://ugmbc-ny.org/"
+  },
+  {
+    "name": "Urban Health Plan, Inc.",
+    "address": "1065 Southern Blvd, Bronx, NY 10459",
+    "zip": "10459",
+    "hours": "Monday–Friday: 8:00 AM – 6:00 PM; Saturday: 8:00 AM – 5:00 PM; Sunday: Closed",
+    "type": "Healthcare Center",
+    "link": "https://www.urbanhealthplan.org/"
+  },
+  {
+    "name": "Word of Life International, Inc.",
+    "address": "830 Union Avenue, Bronx, NY 10459",
+    "zip": "10459",
+    "hours": "Wednesday–Saturday: 9:00 AM – 5:00 PM; Feed the Community Food Pantry: Saturday 11:00 AM; Senior Fitness Class: Thursday 10:00 AM; Food For Seniors Program: Thursday 11:00 AM; Social Services: Wednesday & Thursday 12:00 PM",
+    "type": "Community Service / Food Pantry",
+    "link": "https://www.wordoflifefornewyorkcity.org/"
+  },
+  {
+    "name": "Food Bank For New York City",
+    "address": "39 Broadway - 10th Floor, New York, NY 10006",
+    "zip": "10006",
+    "hours": "Monday–Friday: 9:00 AM – 4:30 PM",
+    "type": "Food Bank",
+    "link": "https://www.foodbanknyc.org/"
+  },
+  {
+    "name": "Metropolitan New York Coordinating Council on Jewish Poverty, Inc.",
+    "address": "77 Water Street, New York, NY 10005",
+    "zip": "10005",
+    "hours": "Monday–Friday: 9:00 AM – 5:00 PM",
+    "type": "Social Services",
+    "link": "https://metcouncil.org/"
+  },
   {
     "name": "Battalion Pentecostal Assembly, Inc.",
-    "address": "454 Beach 67th Street, Arverne, NY",
+    "address": "454 Beach 67th Street, Arverne, NY 11692",
     "zip": "11692",
-    "hours": "2nd and 4th Wednesday of each month",
-    "type": "Food Pantry",
-    "link": "https://www.bparock.org/welcome/"
+    "hours": "Sunday Worship: 12:00 AM – 12:00 AM (24 hours); Monday–Saturday: 12:00 AM – 12:00 AM (24 hours)",
+    "type": "Religious / Community Service",
+    "link": "https://www.bparock.org/"
   },
   {
     "name": "Korean Community Services of Metropolitan New York, Inc.",
-    "address": "203-05 32nd Ave, Bayside, NY",
+    "address": "203-05 32nd Ave, Bayside, NY 11361",
     "zip": "11361",
-    "hours": "Monday - Friday, 9:00 AM - 5:00 PM",
-    "type": "Food Pantry",
+    "hours": "Monday: 9:00 AM – 5:00 PM; Tuesday: 9:00 AM – 8:00 PM; Wednesday: 9:00 AM – 5:00 PM; Thursday: 9:00 AM – 8:00 PM; Friday: 9:00 AM – 5:00 PM; Saturday: 9:00 AM – 5:00 PM",
+    "type": "Social Services",
     "link": "https://kcsny.org/"
   },
   {
     "name": "Mount Moriah African Methodist Episcopal Church",
-    "address": "16-20 Francis Lewis Blvd, Queens, NY",
+    "address": "16-20 Francis Lewis Blvd, Cambria Heights, NY 11411",
     "zip": "11411",
-    "hours": "Not provided",
-    "type": "Food Pantry",
-    "link": "https://mtmoriahamechurch.org/"
+    "hours": "Sunday Worship: 7:30 AM & 9:00 AM; Daily Prayer Calls: 7:30 AM – 7:30 PM; Wednesday Mid-Week Bible Study: 7:30 PM; Saturday Adult Bible Study: Time not specified",
+    "type": "Religious / Community Service",
+    "link": "https://www.moriahcity.org/"
   },
   {
     "name": "Douglaston Local Development Corporation",
-    "address": "234-21 41st Street, Queens, NY",
+    "address": "234-21 41st Street, Douglaston, NY 11363",
     "zip": "11363",
-    "hours": "2nd Sunday of each month, 1:00 PM - 2:00 PM",
-    "type": "Food Pantry",
+    "hours": "Monday–Friday: 9:00 AM – 3:00 PM; Pastor available Tuesday and Thursday: 9:30 AM – 1:00 PM; Other times by appointment",
+    "type": "Community Development",
     "link": "https://www.dougldc.org/"
   },
   {
     "name": "Buddhist Tzu Chi Foundation",
-    "address": "137-77 Northern Boulevard, Queens, NY",
+    "address": "137-77 Northern Boulevard, Flushing, NY 11354",
     "zip": "11354",
-    "hours": "Every Friday, 9:00 AM - 11:00 AM",
-    "type": "Food Pantry",
-    "link": "https://global.tzuchi.org/about-us_who-we-are"
-  }, 
-  {
-    "name": "Metropolitan New York Coordinating Council on Jewish Poverty, Inc.",
-    "address": "77 Water Street, Manhattan, NY",
-    "zip": "10005",
-    "hours": "Not provided",
-    "type": "Food Pantry",
-    "link": "https://metcouncil.org/"
+    "hours": "Monday–Sunday: 10:00 AM – 3:00 PM",
+    "type": "Religious / Community Service",
+    "link": "https://tzuchi.us/offices/ny"
   },
   {
-    "name": "Cabrini Immigrant Services of New York City, Inc.",
-    "address": "701 Ft. Washington Ave, New York, NY",
-    "zip": "10040",
-    "hours": "Tuesday 9:30 AM - 12:30 PM",
-    "type": "Food Pantry",
-    "link": "https://cis-nyc.org/"
+    "name": "CHAZAQ Organization USA, Inc.",
+    "address": "141-24 Jewel Ave, Flushing, NY 11367",
+    "zip": "11367",
+    "hours": "Monday–Thursday: 9:00 AM – 5:00 PM; Friday: 9:00 AM – 3:00 PM",
+    "type": "Community Services",
+    "link": "https://www.chazaq.org/"
   },
   {
-    "name": "Catholic Charities Community Services, Archdiocese of New York",
-    "address": "1011 First Avenue, 6th Floor, New York, NY",
-    "zip": "10022-4112",
-    "hours": "Not provided",
-    "type": "Food Pantry",
-    "link": "https://cccsny.org/"
-  },
-  {
-    "name": "Chai Lifeline, Inc.",
-    "address": "151 West 30th Street, New York, NY",
-    "zip": "10001",
-    "hours": "Not provided",
-    "type": "Meal Support",
-    "link": "https://www.chailifeline.org/"
-  },
-  {
-    "name": "Chinese American Planning Council, Inc.",
-    "address": "150 Elizabeth Street, New York, NY",
-    "zip": "10012",
-    "hours": "Monday - Friday, 9:00 AM - 5:00 PM",
-    "type": "Community Center",
-    "link": "https://www.cpc-nyc.org/"
-  },
-  {
-    "name": "Church of the Holy Apostles",
-    "address": "296 9th Avenue, New York, NY",
-    "zip": "10001",
-    "hours": "Tuesday, Wednesday, Thursday 1:30 PM - 3:00 PM",
-    "type": "Food Pantry",
-    "link": "https://thechurchofholyapostles.org/"
-  },
-  {
-    "name": "City Harvest, Inc.",
-    "address": "150 52nd Street, Brooklyn, NY",
-    "zip": "11232",
-    "hours": "Not provided",
-    "type": "Food Rescue & Distribution",
-    "link": "https://thechurchofholyapostles.org/"
-  },
-  {
-    "name": "CityMeals on Wheels",
-    "address": "355 Lexington Avenue, New York, NY",
-    "zip": "10017",
-    "hours": "Not provided",
-    "type": "Meal Delivery",
-    "link": "https://www.citymeals.org/"
-  },
-  {
-    "name": "Coalition for the Homeless, Inc.",
-    "address": "129 Fulton Street, New York, NY",
-    "zip": "10038",
-    "hours": "Not provided",
-    "type": "Homeless Services",
-    "link": "https://www.coalitionforthehomeless.org/"
-  },
-  {
-    "name": "Community Healthcare Network, Inc.",
-    "address": "60 Madison Avenue, 5th floor, New York, NY",
-    "zip": "10010",
-    "hours": "Not provided",
-    "type": "Healthcare & Food Assistance",
-    "link": "https://www.chnnyc.org/"
-  }, 
-  {
-    "name": "Metropolitan New York Coordinating Council on Jewish Poverty, Inc.",
-    "address": "77 Water Street, Manhattan, NY",
-    "zip": "10005",
+    "name": "South Asian Council for Social Services",
+    "address": "143-02 45th Ave, Flushing, NY 11355",
+    "zip": "11355",
     "hours": "Monday–Friday: 9:00 AM – 5:00 PM",
-    "type": "Food Pantry",
-    "link": "https://www.ecommunity.com/services/dietitian-nutrition-services"
+    "type": "Social Services",
+    "link": "https://sacssny.org/"
+  },
+  {
+    "name": "Young Women's Christian Association of Queens",
+    "address": "42-07 Parsons Blvd, Flushing, NY 11355",
+    "zip": "11355",
+    "type": "Community Organization",
+    "link": "https://www.ywcaqueens.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Queens Jewish Community Council, Inc.",
+    "address": "119-45 Union Turnpike, Forest Hills, NY 11375",
+    "zip": "11375",
+    "type": "Community Organization",
+    "link": "https://qjcc.org/",
+    "hours": "Mon & Wed: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Queens Law Associates Not-For-Profit Corporation",
+    "address": "118-21 Queens Blvd, Forest Hills, NY 11375",
+    "zip": "11375",
+    "type": "Legal Aid",
+    "link": "https://queensdefenders.org/",
+    "hours": "Mon–Fri: 24 hours"
+  },
+  {
+    "name": "American Pakistani Advocacy Group Cares Inc.",
+    "address": "159-16 Union Turnpike, Fresh Meadows, NY 11366",
+    "zip": "11366",
+    "type": "Community Organization",
+    "link": "https://apagusa.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "SCO Family of Services",
+    "address": "1415 Kellum Place, Suite 140, Garden City, NY 11530",
+    "zip": "11530",
+    "type": "Social Services",
+    "link": "https://sco.org/",
+    "hours": "Mon–Fri: 8:00 AM – 5:00 PM"
+  },
+  {
+    "name": "LGBT Network",
+    "address": "125 Kennedy Drive, Suite 100, Hauppauge, NY 11788",
+    "zip": "11788",
+    "type": "LGBTQ+ Support",
+    "link": "https://lgbtnetwork.org/",
+    "hours": "Mon–Thu: 9:00 AM – 9:00 PM; Fri: 9:00 AM – 11:00 PM; Sat–Sun: Closed"
+  },
+  {
+    "name": "Haitian Americans United for Progress, Inc.",
+    "address": "19717 Hillside Ave, Hollis, NY 11423",
+    "zip": "11423",
+    "type": "Community Organization",
+    "link": "https://www.haupinc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 6:00 PM"
+  },
+  {
+    "name": "Mt. Olivet Baptist Church of Hollis",
+    "address": "202-03 Hollis Ave, Hollis, NY 11412",
+    "zip": "11412",
+    "type": "Church",
+    "link": "https://www.mobch.org/",
+    "hours": "Tue–Fri: 10:00 AM – 2:00 PM"
+  },
+  {
+    "name": "Food Bank For New York City",
+    "address": "39 Broadway, 10th Floor, New York, NY 10006",
+    "zip": "10006",
+    "type": "Food Assistance",
+    "link": "https://www.foodbanknyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 4:30 PM"
+  },
+  {
+    "name": "Metropolitan New York Coordinating Council on Jewish Poverty, Inc.",
+    "address": "77 Water Street, Manhattan, NY 10005",
+    "zip": "10005",
+    "type": "Social Services",
+    "link": "https://metcouncil.org/",
+    "hours": "Mon–Thu: 9:00 AM – 5:00 PM; Fri: Closed"
   },
   {
     "name": "Catholic Charities of Staten Island",
-    "address": "6581 Hylan Boulevard, Staten Island, NY",
+    "address": "6581 Hylan Boulevard, Staten Island, NY 10309",
     "zip": "10309",
-    "hours": "Monday: 10:00 AM – 1:00 PM; Wednesday: 10:00 AM – 1:00 PM; Friday: 10:00 AM – 1:00 PM",
-    "type": "Food Pantry",
-    "link": "https://cc-si.org/"
+    "type": "Social Services",
+    "link": "https://cc-si.org/",
+    "hours": "Mon: 10:00 AM – 1:00 PM; Wed: 10:00 AM – 1:00 PM; Fri: 10:00 AM – 1:00 PM"
   },
   {
     "name": "Community Health Action of Staten Island, Inc.",
-    "address": "56 Bay Street, 4th Floor, Staten Island, NY",
+    "address": "56 Bay Street, 4th Floor, Staten Island, NY 10301",
     "zip": "10301",
-    "hours": "Monday–Friday: 9:00 AM – 5:00 PM",
-    "type": "Food Pantry",
-    "link": "https://chasiny.org"
+    "type": "Health Services",
+    "link": "https://chasiny.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
   },
   {
     "name": "Dr. Theodore A. Atlas Foundation, Inc.",
-    "address": "543 Cary Avenue, Staten Island, NY",
+    "address": "543 Cary Avenue, Staten Island, NY 10310",
     "zip": "10310",
-    "hours": "Monday–Friday: 9:00 AM – 6:00 PM",
-    "type": "Food Pantry",
-    "link": "https://dratlasfoundation.com/"
+    "type": "Community Support",
+    "link": "https://dratlasfoundation.com/",
+    "hours": "Mon–Fri: 9:00 AM – 6:00 PM"
   },
   {
     "name": "Jewish Community Center of Staten Island, Inc.",
-    "address": "1466 Manor Road, Staten Island, NY",
+    "address": "1466 Manor Road, Staten Island, NY 10314",
     "zip": "10314",
-    "hours": "Monday–Thursday: 6:00 AM – 10:00 PM; Friday: 6:00 AM – 7:00 PM; Saturday: 7:00 AM – 6:00 PM; Sunday: 7:00 AM – 6:00 PM",
     "type": "Community Center",
-    "link": "https://www.sijcc.org/"
+    "link": "https://www.sijcc.org/",
+    "hours": "Mon–Thu: 6:00 AM – 10:00 PM; Fri: 6:00 AM – 7:00 PM; Sat–Sun: 7:00 AM – 6:00 PM"
   },
   {
     "name": "Meals on Wheels of Staten Island, Inc.",
-    "address": "304 Port Richmond Avenue, Staten Island, NY",
+    "address": "304 Port Richmond Avenue, Staten Island, NY 10302",
     "zip": "10302",
-    "hours": "Monday–Friday: 10:30 AM – 2:00 PM",
-    "type": "Meal Delivery",
-    "link": "https://mealsonwheelsofstatenisland.com/"
+    "type": "Senior Services",
+    "link": "https://mealsonwheelsofsi.org/",
+    "hours": "Mon–Fri: 9:00 AM – 3:30 PM"
   },
   {
     "name": "Staten Island Community Job Center, Inc.",
-    "address": "774 Port Richmond Avenue, Staten Island, NY",
+    "address": "774 Port Richmond Avenue, Staten Island, NY 10302",
     "zip": "10302",
-    "hours": "Monday–Friday: 9:00 AM – 5:00 PM",
     "type": "Employment Services",
-    "link": "https://www.guidestar.org/profile/47-2787706"
+    "link": "https://www.elcentronyc.org/jobs.html",
+    "hours": "Mon–Fri: 7:00 AM – 12:00 PM"
   },
   {
     "name": "Tomchei Shabbos of Staten Island",
-    "address": "22 Niles Place, Staten Island, NY",
+    "address": "22 Niles Place, Staten Island, NY 10314",
     "zip": "10314",
-    "hours": "Not provided",
-    "type": "Food Assistance",
-    "link": "https://thechesedfund.com/sitomcheishabbos/2024-tomchei-shabbos-of-staten-island-verified-emergency-campaign-please-help"
+    "type": "Community Assistance",
+    "link": "https://www.tomcheishabbos.org/",
+    "hours": "Mon–Thu: 9:00 AM – 5:00 PM; Fri: 9:00 AM – 2:00 PM"
   },
   {
     "name": "University of Notre Dame Alumni Club of Staten Island",
-    "address": "64 Bloomingdale Road, Staten Island, NY",
+    "address": "64 Bloomingdale Road, Staten Island, NY 10309",
     "zip": "10309",
-    "hours": "Not provided",
-    "type": "Community Organization",
-    "link": "https://my.nd.edu/topics/1207/home"
+    "type": "Alumni Association",
+    "link": "https://www.ndsi.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Metropolitan New York Coordinating Council on Jewish Poverty, Inc.",
+    "address": "77 Water Street, Manhattan, NY 10005",
+    "zip": "10005",
+    "type": "Social Services",
+    "link": "https://metcouncil.org/",
+    "hours": "Mon–Thu: 9:00 AM – 5:00 PM; Fri: 9:00 AM – 2:00 PM"
+  },
+  {
+    "name": "Cabrini Immigrant Services of New York City, Inc.",
+    "address": "701 Fort Washington Ave, New York, NY 10040",
+    "zip": "10040",
+    "type": "Immigrant Services",
+    "link": "https://cis-nyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Catholic Charities Community Services, Archdiocese of New York",
+    "address": "80 Maiden Lane, 23rd Floor, New York, NY 10038",
+    "zip": "10038",
+    "type": "Social Services",
+    "link": "https://cccsny.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Chai Lifeline, Inc.",
+    "address": "151 West 30th Street, 7th Floor, New York, NY 10001",
+    "zip": "10001",
+    "type": "Support Services for Families",
+    "link": "https://www.chailifeline.org/",
+    "hours": "Mon–Fri: 8:00 AM – 10:00 PM; Sat: 9:00 AM – 8:00 PM; Sun: 11:00 AM – 7:30 PM"
+  },
+  {
+    "name": "Chinese American Planning Council, Inc.",
+    "address": "150 Elizabeth Street, New York, NY 10012",
+    "zip": "10012",
+    "type": "Community Services",
+    "link": "https://www.cpc-nyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Church of the Holy Apostles",
+    "address": "296 9th Avenue, New York, NY 10001",
+    "zip": "10001",
+    "type": "Religious Institution",
+    "link": "https://holyapostlesnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "City Harvest, Inc.",
+    "address": "150 52nd Street, Brooklyn, NY 11232",
+    "zip": "11232",
+    "type": "Food Rescue Organization",
+    "link": "https://www.cityharvest.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "CityMeals on Wheels",
+    "address": "355 Lexington Avenue, New York, NY 10017",
+    "zip": "10017",
+    "type": "Senior Services",
+    "link": "https://www.citymeals.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Coalition for the Homeless, Inc.",
+    "address": "129 Fulton Street, New York, NY 10038",
+    "zip": "10038",
+    "type": "Homeless Services",
+    "link": "https://www.coalitionforthehomeless.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Community Healthcare Network, Inc.",
+    "address": "60 Madison Avenue, 5th Floor, New York, NY 10010",
+    "zip": "10010",
+    "type": "Healthcare Services",
+    "link": "https://www.chnnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Community League of the Heights, Inc.",
+    "address": "500 West 159th Street, New York, NY 10032",
+    "zip": "10032",
+    "type": "Community Services",
+    "link": "https://www.cloth159.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Council on the Environment, Inc.",
+    "address": "100 Gold Street, New York, NY 10038",
+    "zip": "10038",
+    "type": "Environmental Services",
+    "link": "https://www.grownyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Dominican Women's Development Center, Inc.",
+    "address": "519 W. 189th Street, New York, NY 10040",
+    "zip": "10040",
+    "type": "Women's Services",
+    "link": "https://www.dwdc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Evangelical Lutheran Church of the Advent",
+    "address": "2504 Broadway, New York, NY 10025",
+    "zip": "10025",
+    "type": "Religious Institution",
+    "link": "https://www.adventnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Father's Heart Ministries, The",
+    "address": "543-545 East 11th Street, New York, NY 10009",
+    "zip": "10009",
+    "type": "Social Services",
+    "link": "https://www.fathersheartnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "God's Love We Deliver, Inc.",
+    "address": "166 Avenue of the Americas, New York, NY 10013",
+    "zip": "10013",
+    "type": "Food Delivery Services",
+    "link": "https://www.glwd.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Harvest Home Farmer's Market, Inc.",
+    "address": "18 West 126th Street, New York, NY 10027",
+    "zip": "10027",
+    "type": "Farmers Market",
+    "link": "https://www.harvesthomefm.org/",
+    "hours": "Sat: 9:00 AM – 3:00 PM"
+  },
+  {
+    "name": "Henry Street Settlement",
+    "address": "265 Henry Street, New York, NY 10002",
+    "zip": "10002",
+    "type": "Community Services",
+    "link": "https://www.henrystreet.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Hetrick-Martin Institute, Inc.",
+    "address": "2 Astor Place, New York, NY 10003",
+    "zip": "10003",
+    "type": "Youth & LGBTQ+ Services",
+    "link": "https://www.hmi.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Hispanic Federation, Inc.",
+    "address": "55 Exchange Place, Suite 501, New York, NY 10005",
+    "zip": "10005",
+    "type": "Advocacy & Social Services",
+    "link": "https://www.hispanicfederation.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Lower East Side Girls Club of New York, Inc., The",
+    "address": "101 Avenue D, New York, NY 10009",
+    "zip": "10009",
+    "type": "Youth Services",
+    "link": "https://www.girlsclub.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Metropolitan College of New York",
+    "address": "60 West Street, New York, NY 10006",
+    "zip": "10006",
+    "type": "Higher Education",
+    "link": "https://www.mcny.edu/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Nazareth Housing, Inc.",
+    "address": "519 East 11th Street, New York, NY 10009",
+    "zip": "10009",
+    "type": "Affordable Housing Services",
+    "link": "https://www.nazarethhousingnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "New Alternatives for Children, Inc.",
+    "address": "37 West 26th Street, New York, NY 10010",
+    "zip": "10010",
+    "type": "Child Services",
+    "link": "https://www.nackidscan.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "New York Common Pantry, Inc.",
+    "address": "8 East 109th Street, New York, NY 10029",
+    "zip": "10029",
+    "type": "Food Assistance",
+    "link": "https://www.nycommonpantry.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "NY Community Fridge Corp.",
+    "address": "1760 2nd Avenue, New York, NY 10128",
+    "zip": "10128",
+    "type": "Food Access",
+    "link": "https://www.nycommunityfridge.org/",
+    "hours": "Mon–Sun: 24 hours"
+  },
+  {
+    "name": "Palante Harlem, Inc.",
+    "address": "1411 Amsterdam Avenue, Ground Floor, New York, NY 10027",
+    "zip": "10027",
+    "type": "Community Services",
+    "link": "https://www.palanteharlem.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Phipps Neighborhoods, Inc.",
+    "address": "902 Broadway, New York, NY 10010",
+    "zip": "10010",
+    "type": "Youth & Family Services",
+    "link": "https://www.phippsny.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Rauschenbusch Metro Ministries, Inc.",
+    "address": "410 W. 40th Street, New York, NY 10018",
+    "zip": "10018",
+    "type": "Community & Social Services",
+    "link": "https://www.mbcnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Rethink Food NYC, Inc.",
+    "address": "75 Broad St, Suite 707, New York, NY 10004",
+    "zip": "10004",
+    "type": "Food Recovery",
+    "link": "https://www.rethinkfood.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Trinity's Services and Food for the Homeless, Inc.",
+    "address": "602 E. 9th Street, New York, NY 10009",
+    "zip": "10009",
+    "type": "Homeless Services",
+    "link": "https://www.safhnyc.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "United Jewish Council of the East Side, Inc.",
+    "address": "465 Grand Street, New York, NY 10002",
+    "zip": "10002",
+    "type": "Community Services",
+    "link": "https://www.ujces.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Vision Urbana, Inc.",
+    "address": "207-209 East Broadway, New York, NY 10002",
+    "zip": "10002",
+    "type": "Community Services",
+    "link": "https://www.visionurbana.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Volunteers of America - Greater New York, Inc.",
+    "address": "135 W. 50th Street, New York, NY 10020",
+    "zip": "10020",
+    "type": "Social Services",
+    "link": "https://www.voa-gny.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Welcome to Chinatown, Inc.",
+    "address": "115 Bowery, New York, NY 10002",
+    "zip": "10002",
+    "type": "Community Services",
+    "link": "https://www.welcometochinatown.com/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "West Side Center for Community Life, Inc.",
+    "address": "263 West 86th Street, New York, NY 10024",
+    "zip": "10024",
+    "type": "Community Services",
+    "link": "https://www.wscah.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Xavier Mission, Inc.",
+    "address": "55 West 15th Street, New York, NY 10011",
+    "zip": "10011",
+    "type": "Food & Homeless Services",
+    "link": "https://www.xaviermission.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Young Men's Christian Association of Greater New York",
+    "address": "5 W. 63rd Street, 6th Floor, New York, NY 10023",
+    "zip": "10023",
+    "type": "Community & Fitness Services",
+    "link": "https://www.ymcanyc.org/",
+    "hours": "Mon–Fri: 6:00 AM – 10:00 PM; Sat–Sun: 7:00 AM – 8:00 PM"
+  },
+  {
+    "name": "Asian Americans For Equality, Inc.",
+    "address": "108 Norfolk Street, Ground Floor, New York, NY 10002",
+    "zip": "10002",
+    "type": "Community Services & Advocacy",
+    "link": "https://www.aafe.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "House of Good Deeds, Inc.",
+    "address": "1 River Place #1406, New York, NY 10036",
+    "zip": "10036",
+    "type": "Social Services",
+    "link": "https://www.houseofgooddeeds.org/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Uplift NYC, Inc.",
+    "address": "73 Elwood Street, Suite 1B, New York, NY 10040",
+    "zip": "10040",
+    "type": "Community Services",
+    "link": "https://www.upliftnyc.us/",
+    "hours": "Mon–Fri: 9:00 AM – 5:00 PM"
   }
-
-  
 ]
+

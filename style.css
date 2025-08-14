@@ -12,16 +12,6 @@ header nav {
   text-align: center;
   padding: 15px;
   border-bottom: 1px solid #ddd;
-  padding-top: 30px;
-  padding-bottom: 30px;
-}
-
-nav img {
-  height: 80px;
-  width: 80px;
-  float: left;
-  position: relative;
-  top: -30px;
 }
 
 nav a {
@@ -35,13 +25,9 @@ nav a.active {
   border-bottom: 2px solid black;
 }
 
-h1,h2 {
-  text-align: center;
-}
-
 /* Big welcome section */
 .hero {
-
+  background-image: url('your-image.jpg');
   background-position: center;
   background-size: cover;
   text-align: center;
@@ -113,4 +99,8 @@ h1,h2 {
   width: 250px;
   border-radius: 8px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h2{
+  text-align: center;
 }
